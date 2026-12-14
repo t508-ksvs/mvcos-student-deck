@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>MVCOS 31–60 核心單字｜字根字族學生自學版</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/deck.css">
+</head>
+<body>
+<div class="deck">
+  <div class="progress"><div class="progress-fill" id="progress"></div></div>
+  <main class="slides" id="slides" aria-live="polite"></main>
+
+  <nav class="deck-nav" aria-label="簡報導覽列">
+    <div class="nav-group nav-left">
+      <button type="button" class="nav-btn" id="btn-prev" aria-label="上一頁">◀ <span class="nav-btn-label">上一頁</span></button>
+      <button type="button" class="nav-btn" id="btn-next" aria-label="下一頁"><span class="nav-btn-label">下一頁</span> ▶</button>
+    </div>
+
+    <div class="nav-center">
+      <span class="nav-counter"><span id="current-page">1</span> / <span id="total-pages">1</span></span>
+      <span class="mastery-status" id="mastery-status">已學會 0 / 30</span>
+    </div>
+
+    <div class="nav-group nav-right">
+      <button type="button" class="nav-btn" id="btn-speed" title="切換英文語音速度">語速 0.9x</button>
+      <button type="button" class="nav-btn" id="btn-grid" title="開啟總覽與搜尋 (快捷鍵 O)">O 總覽</button>
+      <button type="button" class="nav-btn nav-desktop-only" id="btn-full" title="全螢幕 (快捷鍵 F)">F 全螢幕</button>
+    </div>
+  </nav>
+</div>
+
+<div class="grid-modal" id="grid-modal" role="dialog" aria-modal="true" aria-label="全頁面總覽與搜尋">
+  <div class="grid-modal-inner">
+    <div class="grid-modal-header">
+      <div class="grid-modal-title-row">
+        <h2>全頁面總覽 &amp; 快速跳轉</h2>
+        <button type="button" class="nav-btn" id="btn-grid-close" aria-label="關閉總覽">✕ 關閉</button>
+      </div>
+      <div class="grid-search-row">
+        <input type="search" id="grid-search" placeholder="輸入單字或編號搜尋，例如 59 或 current..." autocomplete="off" aria-label="搜尋單字或編號">
+      </div>
+    </div>
+    <div class="grid-container" id="grid-container"></div>
+  </div>
+</div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="放大檢視圖片">
+  <button type="button" class="lightbox-close" id="lightbox-close" aria-label="關閉放大圖片">✕ 關閉放大</button>
+  <img id="lightbox-image" src="" alt="放大檢視圖片">
+</div>
+
+<div class="toast" id="study-toast" role="status" aria-live="polite"></div>
+
+<script src="data/words.js"></script>
+<script src="assets/js/deck.js"></script>
+</body>
+</html>
