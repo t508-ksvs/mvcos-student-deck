@@ -101,7 +101,8 @@
       ],
       coreImage: { src: "assets/images/core/34-uniform.webp", label: "核心圖｜uniform" },
       extensionImages: [
-        { src: "assets/images/extensions/34-form.webp", label: "字族圖｜form" }
+        { src: "assets/images/extensions/34-form.webp", label: "字族圖｜form" },
+        { src: "assets/images/extensions/34-uni.webp", label: "字首圖｜uni-（一、單一）", words: ["unit", "unite", "uniform", "unique", "universe", "university"] }
       ],
       familyWords: ["uniform", "unit", "unite", "unique", "universe", "university", "form", "formal", "inform", "information", "reform", "transform", "transformation"],
       quiz: {
